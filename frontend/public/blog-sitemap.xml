@@ -3,8 +3,20 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
     <url>
         <loc>https://sapnhap.org/blog</loc>
-        <lastmod>2026-10-26</lastmod>
+        <lastmod>2026-11-02</lastmod>
         <xhtml:link rel="alternate" hreflang="vi-VN" href="https://sapnhap.org/blog"/>
+    </url>
+
+    <!-- Cẩm nang thủ tục hành chính sau sáp nhập -->
+    <url>
+        <loc>https://sapnhap.org/blog/cccd-vneid-sau-sap-nhap-2025</loc>
+        <lastmod>2026-11-02</lastmod>
+        <xhtml:link rel="alternate" hreflang="vi-VN" href="https://sapnhap.org/blog/cccd-vneid-sau-sap-nhap-2025"/>
+    </url>
+    <url>
+        <loc>https://sapnhap.org/blog/so-do-dinh-chinh-sau-sap-nhap-2025</loc>
+        <lastmod>2026-11-02</lastmod>
+        <xhtml:link rel="alternate" hreflang="vi-VN" href="https://sapnhap.org/blog/so-do-dinh-chinh-sau-sap-nhap-2025"/>
     </url>
 
     <url>
