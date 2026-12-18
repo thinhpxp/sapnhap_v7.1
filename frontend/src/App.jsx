@@ -5,6 +5,7 @@ import { useI18n } from './hooks/useI18n.js';
 import { Header } from './components/layout/Header.jsx';
 import { LeftPanel } from './components/layout/LeftPanel.jsx';
 import { RightPanel } from './components/layout/RightPanel.jsx';
+import { SeoContentGuide } from './components/layout/SeoContentGuide.jsx';
 import { Footer } from './components/layout/Footer.jsx';
 import { fetchOldData, fetchLookup } from './services/api.js';
 import { normalizeLookupResponse } from './utils/formatters.js';
@@ -183,6 +184,9 @@ export function App() {
           t={t}
         />
       </main>
+
+      {/* Cẩm nang SEO/GEO & FAQ (hiển thị ngay phía trên Footer) */}
+      <SeoContentGuide lang={lang} />
 
       {/* Footer */}
       <Footer t={t} lang={lang} />

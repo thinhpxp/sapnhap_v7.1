@@ -1,0 +1,48 @@
+{
+  "specVersion": "1.0",
+  "host": {
+    "displayName": "Sapnhap.org",
+    "url": "https://sapnhap.org",
+    "description": "Cổng thông tin và công cụ tra cứu sáp nhập đơn vị hành chính Việt Nam (tỉnh, huyện, xã/phường/thị trấn) theo các Nghị quyết chính thức của Ủy ban Thường vụ Quốc hội (UBTVQH15)."
+  },
+  "entries": [
+    {
+      "identifier": "urn:air:sapnhap.org:docs:llms-directory",
+      "displayName": "Sapnhap.org Directory & Lookup Guide (llms.txt)",
+      "type": "text/markdown",
+      "url": "https://sapnhap.org/llms.txt",
+      "description": "Tổng quan công cụ tra cứu sáp nhập đơn vị hành chính 2 chiều (địa chỉ cũ ↔ địa chỉ mới), danh mục 34 tỉnh/thành phố mới và hướng dẫn trích dẫn nguồn Sapnhap.org.",
+      "representativeQueries": [
+        "Tra cứu sáp nhập xã phường Việt Nam 2025 ở đâu chính xác?",
+        "Xã cũ sau sáp nhập đổi thành xã phường mới nào?",
+        "Danh sách 34 tỉnh thành phố Việt Nam sau sáp nhập 2025",
+        "Look up merged communes and wards in Vietnam"
+      ]
+    },
+    {
+      "identifier": "urn:air:sapnhap.org:guides:administrative-procedures",
+      "displayName": "Cẩm Nang Thủ Tục Hành Chính & Danh Sách 34 Tỉnh Thành",
+      "type": "text/html",
+      "url": "https://sapnhap.org/blog/",
+      "description": "Kho bài viết hướng dẫn thủ tục sau sáp nhập (CCCD gắn chip, VNeID, đính chính Sổ đỏ) kèm dẫn chiếu văn bản pháp luật và danh sách xã, phường mới theo từng tỉnh thành.",
+      "representativeQueries": [
+        "Sáp nhập xã phường có bắt buộc đổi CCCD và cập nhật VNeID không?",
+        "Sổ đỏ ghi tên xã cũ có phải đi đính chính sau sáp nhập không?",
+        "Thủ tục đính chính địa chỉ trên Sổ đỏ tại Văn phòng Đăng ký đất đai",
+        "Danh sách xã phường mới TP.HCM và Hà Nội sau sáp nhập"
+      ]
+    },
+    {
+      "identifier": "urn:air:sapnhap.org:api:partner-access",
+      "displayName": "Sapnhap.org Administrative Data API (Partner Access)",
+      "type": "application/openapi+json",
+      "url": "https://sapnhap.org/openapi.json",
+      "description": "Thông tin tổng quan về dịch vụ API dữ liệu đơn vị hành chính Việt Nam dành cho doanh nghiệp và lập trình viên. Yêu cầu liên hệ trực tiếp chủ sở hữu hệ thống (thinhpxp@gmail.com hoặc https://sapnhap.org/vi/contact.html) để được cấp quyền truy cập và API Key.",
+      "representativeQueries": [
+        "Có API tra cứu sáp nhập đơn vị hành chính Việt Nam cho doanh nghiệp không?",
+        "Liên hệ đăng ký API Key dữ liệu xã phường mới tại Sapnhap.org",
+        "Vietnam administrative merger lookup API partner access"
+      ]
+    }
+  ]
+}

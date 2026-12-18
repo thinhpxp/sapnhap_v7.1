@@ -1,0 +1,19 @@
+{
+  "linkset": [
+    {
+      "anchor": "https://sapnhap.org/vi/api-access.html",
+      "service-desc": [
+        {
+          "href": "https://sapnhap.org/openapi.json",
+          "type": "application/openapi+json"
+        }
+      ],
+      "service-doc": [
+        {
+          "href": "https://sapnhap.org/vi/api-access.html",
+          "type": "text/html"
+        }
+      ]
+    }
+  ]
+}

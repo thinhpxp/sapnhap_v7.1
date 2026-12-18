@@ -1,0 +1,34 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Sapnhap.org — Vietnam Administrative Merger Data API (Partner Access)",
+    "version": "1.0.0",
+    "summary": "Standardized Vietnam administrative unit merger lookup API (requires owner approval).",
+    "description": "Sapnhap.org maintains structured API endpoints for 2-way lookup of merged Vietnamese administrative units (provinces, districts, wards/communes) based on official UBTVQH15 resolutions. Direct API access is restricted and not publicly open for anonymous automated consumption. To request API access, integration details, or an API key, end users and organizations must contact the system owner directly at thinhpxp@gmail.com or https://sapnhap.org/vi/contact.html. For interactive free lookup, visit https://sapnhap.org/.",
+    "contact": {
+      "name": "Sapnhap.org System Owner",
+      "email": "thinhpxp@gmail.com",
+      "url": "https://sapnhap.org/vi/contact.html"
+    }
+  },
+  "externalDocs": {
+    "description": "Thông tin đăng ký quyền truy cập API Sapnhap.org (API Access Documentation)",
+    "url": "https://sapnhap.org/vi/api-access.html"
+  },
+  "components": {
+    "securitySchemes": {
+      "ApiKeyAuth": {
+        "type": "apiKey",
+        "in": "header",
+        "name": "X-API-Key",
+        "description": "Private API key issued directly by the Sapnhap.org owner. Contact thinhpxp@gmail.com or https://sapnhap.org/vi/contact.html."
+      }
+    }
+  },
+  "security": [
+    {
+      "ApiKeyAuth": []
+    }
+  ],
+  "paths": {}
+}
